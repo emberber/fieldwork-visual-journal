@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+photos/
+input/
+outputs/
+output/
+inspection/
+test-output/
+playwright-report/
+*.gif
+*.jpg
+*.jpeg
+*.webp
+*.png
+.env*
